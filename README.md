@@ -1,3 +1,3 @@
-# .Cloud PC
+# Cloud PC
 #
 #
